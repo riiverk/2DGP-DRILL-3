@@ -18,14 +18,6 @@ def move_right():
         draw_boy(750, y)
     pass
 
-
-def move_bottom():
-    print('Moving bottom')
-    for x in range(50, 750, 5):
-        draw_boy(x, 90)
-    pass
-
-
 def move_left():
     print('Moving left')
     for y in range(550, 90, -5):
@@ -33,12 +25,27 @@ def move_left():
     pass
 
 
+def move_right_bottom():
+    print('Move Right Bottom')
+    for x in range(400, 750, 5):
+        draw_boy(x, 90)
+    pass
+
+
+def move_left_bottom():
+    print('Move Left Bottom')
+    for x in range(50, 400, 5):
+        draw_boy(x, 90)
+    pass
+
+
 def move_rectangle():
     print('Move Rectangle')
-    move_bottom()
+    move_right_bottom()
     move_right()
     move_top()
     move_left()
+    move_left_bottom()
     pass
 
 
@@ -99,9 +106,8 @@ def move_triangle():
 
 while True:
     move_triangle()
-    # move_circle()
-    # move_rectangle()
-    break
+    move_circle()
+    move_rectangle()
     pass
 
 
