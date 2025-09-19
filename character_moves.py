@@ -35,9 +35,9 @@ def move_left():
 
 def move_rectangle():
     print('Move Rectangle')
-    # move_top()
-    # move_right()
-    # move_bottom()
+    move_bottom()
+    move_right()
+    move_top()
     move_left()
     pass
 
@@ -62,7 +62,7 @@ while True:
 
     # move_circle()
     move_rectangle()
-    break
+    # break
     pass
 
 
