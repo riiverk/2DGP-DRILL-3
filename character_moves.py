@@ -45,7 +45,7 @@ def move_rectangle():
 def move_circle():
     print('Move Circle')
     r = 230
-    for deg in range(0,360):
+    for deg in range(270,-90, -1):
         x = r * math.cos(math.radians(deg)) + 400
         y = r * math.sin(math.radians(deg)) + 320
         draw_boy(x, y)
