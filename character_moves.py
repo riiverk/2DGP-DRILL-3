@@ -74,11 +74,26 @@ def move_diagonal_down():
     pass
 
 
+def move_right_bottom_t():
+    print('Move Right Bottom')
+    for x in range(400, 650, 5):
+        draw_boy(x, 90)
+    pass
+
+
+def move_left_bottom_t():
+    print('Move Left Bottom')
+    for x in range(150, 400, 5):
+        draw_boy(x, 90)
+    pass
+
+
 def move_triangle():
     print('Move Triangle')
-    # move_bottom()
+    move_right_bottom_t()
     move_diagonal_up()
     move_diagonal_down()
+    move_left_bottom_t()
     pass
 
 
