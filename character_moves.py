@@ -66,8 +66,11 @@ def move_diagonal_up():
         draw_boy(x, y)
     pass
 
-
 def move_diagonal_down():
+    print('Move Diagonal Down')
+    for x in range (400, 150, -5):
+        y = (x - 150) * math.sqrt(3) + 90
+        draw_boy(x, y)
     pass
 
 
