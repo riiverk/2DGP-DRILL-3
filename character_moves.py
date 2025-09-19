@@ -60,6 +60,10 @@ def draw_boy(x: float, y: float):
 
 
 def move_diagonal_up():
+    print('Move Diagonal Up')
+    for x in range (650, 400, -5):
+        y = (650 - x) * math.sqrt(3) + 90
+        draw_boy(x, y)
     pass
 
 
@@ -69,7 +73,7 @@ def move_diagonal_down():
 
 def move_triangle():
     print('Move Triangle')
-    move_bottom()
+    # move_bottom()
     move_diagonal_up()
     move_diagonal_down()
     pass
